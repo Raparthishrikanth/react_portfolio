@@ -21,7 +21,7 @@ export const Writing: React.FC<WritingProps> = ({ data }) => {
   return (
     <section id="writing" className="section container">
       <h2 className="section-title">
-        <span className="section-num">04.</span> Writing & Blogs
+        <span className="section-num">05.</span> Writing & Blogs
       </h2>
 
       <div className="blog-list">

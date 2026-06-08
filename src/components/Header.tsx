@@ -53,9 +53,10 @@ export const Header: React.FC<HeaderProps> = ({ data }) => {
   const navItems = [
     { label: 'Skills', id: 'skills', num: '01.' },
     { label: 'Experience', id: 'experience', num: '02.' },
-    { label: 'Projects', id: 'projects', num: '03.' },
-    { label: 'Writing', id: 'writing', num: '04.' },
-    { label: 'Contact', id: 'contact', num: '05.' },
+    { label: 'Education', id: 'education', num: '03.' },
+    { label: 'Projects', id: 'projects', num: '04.' },
+    { label: 'Writing', id: 'writing', num: '05.' },
+    { label: 'Contact', id: 'contact', num: '06.' },
   ];
 
   return (

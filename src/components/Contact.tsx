@@ -12,7 +12,7 @@ export const Contact: React.FC<ContactProps> = ({ data }) => {
   return (
     <section id="contact" className="section container">
       <div className="contact-wrapper">
-        <p className="hero-intro" style={{ marginBottom: '8px' }}>05. What's Next?</p>
+        <p className="hero-intro" style={{ marginBottom: '8px' }}>06. What's Next?</p>
         <h2 className="section-title" style={{ justifyContent: 'center', marginBottom: '20px' }}>
           Get In Touch
         </h2>

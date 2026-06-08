@@ -14,7 +14,7 @@ export const Projects: React.FC<ProjectsProps> = ({ data }) => {
   return (
     <section id="projects" className="section container">
       <h2 className="section-title">
-        <span className="section-num">03.</span> Projects
+        <span className="section-num">04.</span> Projects
       </h2>
 
       <div className="projects-grid">
