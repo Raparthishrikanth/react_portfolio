@@ -1,0 +1,270 @@
+{
+  "profile": {
+    "name": "Srikanth Raparthi",
+    "title": "Senior Software Engineer",
+    "bio": "Senior Software Engineer with 4.5+ years of experience building scalable enterprise applications, cloud-native platforms, and AI-powered solutions using Python, FastAPI, Django, React, PostgreSQL, MySQL, AWS, and Azure. AWS Certified Solutions Architect with strong expertise in cloud architecture, performance optimization, scalable system design, CI/CD, and modern software engineering practices.",
+    "location": "Hyderabad, India",
+    "phone": "+91 6301581087",
+    "email": "shrikanth7raparthi@gmail.com",
+    "resumeUrl": "/resume.docx",
+    "socials": {
+      "github": "https://github.com/Raparthishrikanth",
+      "linkedin": "https://www.linkedin.com/in/srikanth-raparthi-104086170/",
+      "email": "mailto:shrikanth7raparthi@gmail.com"
+    }
+  },
+  "skills": {
+    "Languages": [
+      "Python",
+      "SQL",
+      "JavaScript",
+      "TypeScript",
+      "Java"
+    ],
+    "Backend Frameworks": [
+      "FastAPI",
+      "Django",
+      "Django REST Framework",
+      "Flask"
+    ],
+    "Frontend": [
+      "React.js",
+      "Angular",
+      "HTML5",
+      "CSS3",
+      "Bootstrap",
+      "JavaScript",
+      "jQuery"
+    ],
+    "Databases": [
+      "PostgreSQL",
+      "MySQL",
+      "SQLite",
+      "MongoDB"
+    ],
+    "Cloud & DevOps": [
+      "AWS (Lambda, API Gateway, EC2, RDS, DynamoDB, CloudFront)",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "GitHub Actions",
+      "CI/CD"
+    ],
+    "Caching & Messaging": [
+      "Redis",
+      "RabbitMQ",
+      "Kafka",
+      "Celery"
+    ],
+    "AI/ML & GenAI": [
+      "OpenAI APIs",
+      "LangChain",
+      "LangGraph",
+      "Pandas",
+      "NumPy",
+      "MCP",
+      "RAG Architecture"
+    ],
+    "Architecture": [
+      "Microservices",
+      "Distributed Systems",
+      "Event-Driven Architecture",
+      "Serverless Computing",
+      "System Design"
+    ],
+    "Certifications": [
+      "AWS Certified Solutions Architect – Associate (SAA-C03)",
+      "AWS Certified Data Engineer – Associate",
+      "Databricks Certified Data Engineer Associate",
+      "Databricks Certified Data Engineer Professional"
+    ]
+  },
+  "experiences": [
+    {
+      "id": "exp-1",
+      "role": "Senior Software Engineer",
+      "company": "Coforge Limited",
+      "location": "Hyderabad, India",
+      "period": "Oct 2025 – Apr 2026",
+      "description": [
+        "Designed and developed 40+ REST APIs supporting payroll, onboarding, benefits administration, and workforce management operations on TriNet platform.",
+        "Improved API response times by 35% through PostgreSQL query optimization, indexing strategies, and caching mechanisms.",
+        "Automated onboarding and compliance workflows, reducing manual procurement and operational effort by nearly 50%.",
+        "Developed event-driven and serverless services using AWS Lambda, API Gateway, Redis, and RabbitMQ to improve scalability.",
+        "Built secure JWT authentication and RBAC authorization mechanisms protecting sensitive employee and payroll databases.",
+        "Developed an enterprise HR chatbot using OpenAI APIs, LangChain, LangGraph, and RAG architecture, reducing support dependency by 30-40%."
+      ],
+      "tags": [
+        "FastAPI",
+        "Django",
+        "React",
+        "AWS",
+        "OpenAI",
+        "LangChain",
+        "LangGraph",
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "Software Engineer",
+      "company": "Tata Consultancy Services",
+      "location": "Hyderabad, India",
+      "period": "Dec 2021 – Oct 2025",
+      "description": [
+        "Built British Council procurement and finance automation services supporting supplier onboarding, invoicing, and payment workflows.",
+        "Developed and maintained 25+ REST APIs integrating procurement, supplier, and Axis Bank invoice-processing systems.",
+        "Automated invoice validation and PO matching processes, reducing manual procurement effort by 40% with automated 3-way/4-way matching.",
+        "Optimized PostgreSQL operations and reporting views, reducing report and transaction processing times by 35%.",
+        "Implemented Redis caching, Celery background jobs, and CI/CD pipelines using Jenkins and GitHub Actions."
+      ],
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "PostgreSQL",
+        "MySQL",
+        "Angular",
+        "AWS",
+        "Redis",
+        "Celery",
+        "Jenkins"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "degree": "Bachelor of Technology (B.Tech)",
+      "institution": "JNTU University",
+      "location": "Hyderabad, India",
+      "period": "July 2017 – May 2021",
+      "description": [
+        "Graduated with a Bachelor of Technology in Electrical & Electronics Engineering.",
+        "Relevant coursework: Data Structures, Algorithms, Systems Programming, SQL Databases, Object Oriented Design."
+      ],
+      "tags": [
+        "Java",
+        "SQL",
+        "Data Structures",
+        "Algorithms",
+        "Systems Design"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "TriNet — PEO & HR Management Platform",
+      "description": [
+        "A secure, high-throughput HR suite managing employee lifecycle onboarding, benefits, and payroll services.",
+        "Built 40+ REST API endpoints using FastAPI and Django REST Framework for low-latency payroll transactions.",
+        "Optimized database execution paths in PostgreSQL to reduce query processing time by 35%.",
+        "Configured event-driven serverless background message queues using AWS Lambda, API Gateway, and RabbitMQ."
+      ],
+      "tags": [
+        "FastAPI",
+        "Django",
+        "PostgreSQL",
+        "AWS Lambda",
+        "RabbitMQ",
+        "React.js"
+      ],
+      "sourceUrl": "https://github.com",
+      "liveUrl": "https://linkedin.com"
+    },
+    {
+      "id": "proj-2",
+      "title": "Enterprise RAG HR Assistant",
+      "description": [
+        "An AI chatbot utilizing Large Language Models to automate HR support ticket resolution.",
+        "Built using OpenAI APIs, LangChain, and LangGraph for managing stateful conversational flows.",
+        "Designed a Retrieval-Augmented Generation (RAG) system using vector indexing on company policy documentation.",
+        "Protected endpoints with secure JWT validation and Role-Based Access Control (RBAC), reducing ticket counts by 40%."
+      ],
+      "tags": [
+        "OpenAI API",
+        "LangChain",
+        "LangGraph",
+        "RAG Architecture",
+        "Python",
+        "FastAPI"
+      ],
+      "sourceUrl": "https://github.com",
+      "liveUrl": "https://linkedin.com"
+    },
+    {
+      "id": "proj-3",
+      "title": "British Council — Source-to-Pay Automation",
+      "description": [
+        "An automated procurement engine managing supplier onboarding, invoice verification, and payment gateways.",
+        "Developed and maintained 25+ integration APIs using Django, FastAPI, and Angular.",
+        "Automated invoice validity testing and purchase order matching, saving over 40% manual procurement effort.",
+        "Leveraged Celery queueing and Redis cache structures to process high-throughput vendor invoices."
+      ],
+      "tags": [
+        "Django",
+        "FastAPI",
+        "PostgreSQL",
+        "Angular",
+        "Redis",
+        "Celery",
+        "Jenkins"
+      ],
+      "sourceUrl": "https://github.com",
+      "liveUrl": "https://linkedin.com"
+    },
+    {
+      "id": "proj-4",
+      "title": "Axis Bank — Invoice Processing System",
+      "description": [
+        "A finance workflow system validating vendor billing invoices against active bank ledger PO database entries.",
+        "Designed automated 3-way and 4-way invoice matching criteria to check quantities and pricing.",
+        "Built REST APIs using Django and MySQL enabling external vendors to upload invoices and track payment schedules.",
+        "Reduced database locking and execution times by 30% through selective indexing and query tuning."
+      ],
+      "tags": [
+        "Django",
+        "Angular",
+        "MySQL",
+        "AWS RDS",
+        "REST APIs",
+        "System Design"
+      ],
+      "sourceUrl": "https://github.com",
+      "liveUrl": "https://linkedin.com"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Building Stateful AI Agents: A Guide to LangGraph and RAG",
+      "date": "May 12, 2026",
+      "readTime": "6 min read",
+      "tags": [
+        "GenAI",
+        "LangGraph",
+        "LangChain",
+        "Python",
+        "RAG"
+      ],
+      "content": "<h2>Introduction to LangGraph</h2><p>While traditional LLM pipelines run sequentially (e.g. prompt -> LLM -> output), complex enterprise workflows require stateful, cyclic decisions. That's where **LangGraph** comes in. In this post, we discuss how to build a stateful HR chatbot integrating company policies via RAG architecture.</p><h3>Why Sequential Pipelines Fall Short</h3><p>In standard RAG, the user prompt is embedded, similar articles are retrieved, and the LLM responds. But what if the retrieved documentation doesn't contain the answer? A sequential pipeline will return a generic response. In LangGraph, we can design a loop where the agent reflects on the search results, decides to search again with a rewritten query, or requests human intervention.</p><h3>Implementing State Management</h3><p>LangGraph models conversations as state graphs. We define nodes (functions representing actions) and edges (transitions based on outcomes). The graph's state is preserved in a thread, allowing complex multi-turn reasoning.</p>"
+    },
+    {
+      "id": "blog-2",
+      "title": "Optimizing FastAPI with PostgreSQL: Query Performance at Scale",
+      "date": "Feb 22, 2026",
+      "readTime": "8 min read",
+      "tags": [
+        "FastAPI",
+        "PostgreSQL",
+        "Query Optimization",
+        "Performance"
+      ],
+      "content": "<h2>Scaling APIs from 100 to 10,000 RPS</h2><p>FastAPI is fast. However, database connections are almost always the primary bottleneck. In our TriNet HR migration, we reduced REST API response times by 35% through query optimization and database indexing.</p><h3>1. Connection Pooling</h3><p>Creating a database connection is expensive. Use connection pooling libraries (like SQLAlchemy's pool size configuration) to reuse connections instead of creating them on every HTTP request.</p><h3>2. Eager Loading vs Lazy Loading</h3><p>Avoid the N+1 query problem by using eager loading (JOINs) when fetching related entities, rather than lazy loading which fires separate SQL calls for every child row.</p><h3>3. Composite Indexing</h3><p>Analyze query execution paths (using <code>EXPLAIN ANALYZE</code>) to identify missing indexes on frequently searched multi-column queries.</p>"
+    }
+  ]
+}
