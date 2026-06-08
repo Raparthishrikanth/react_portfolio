@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Terminal, Settings } from 'lucide-react';
+import { Terminal, Settings, Menu, X } from 'lucide-react';
 import type { PortfolioData } from '../App';
 
 interface HeaderProps {
@@ -9,8 +9,14 @@ interface HeaderProps {
 
 export const Header: React.FC<HeaderProps> = ({ data }) => {
   const [scrolled, setScrolled] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+
+  // Close mobile menu on transition/navigation
+  useEffect(() => {
+    setMobileMenuOpen(false);
+  }, [location]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -68,8 +74,17 @@ export const Header: React.FC<HeaderProps> = ({ data }) => {
           <span className="logo-slash">.dev</span>
         </Link>
 
-        {/* Desktop Links */}
-        <div className="nav-links">
+        {/* Hamburger Menu Toggle */}
+        <button
+          className="mobile-menu-toggle"
+          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          aria-label="Toggle navigation menu"
+        >
+          {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+        </button>
+
+        {/* Navigation Links */}
+        <div className={`nav-links ${mobileMenuOpen ? 'active' : ''}`}>
           {navItems.map((item) => (
             <button
               key={item.id}
